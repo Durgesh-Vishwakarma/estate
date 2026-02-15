@@ -106,6 +106,7 @@ function App() {
       });
       if (!response.ok) throw new Error("Failed to save content");
       setStatus("Changes saved.");
+      window.alert("Changes saved successfully.");
     } catch (error) {
       setStatus("Save failed. Check API connection.");
     }
